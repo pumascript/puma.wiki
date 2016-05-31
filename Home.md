@@ -8,6 +8,7 @@
 * [What Problem Does PumaScript Solve?](#what-problem-does-pumascript-solve)
 * [PumaScript Editor](#pumascript-editor)
 * [PumaScript meta-functions](#pumascript-meta-functions)
+* [Work with Git](https://github.com/emravera/puma/wiki/working-with-Git)
 * [The PumaScript Team](#the-pumascript-team)
 
 
