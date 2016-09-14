@@ -156,15 +156,9 @@ Both functions returns an Array with the results. If the array is empty it means
 * Alexis Ferreyra
 * Emanuel Ravera
 * Nestor Navarro
-* Julieta Alvarez
 * Ricardo Medel
 * Albertina Durante
 * Diego Campos
-
-#### Security track
-
-* Marcelo Gonzalez
-* Martin Molina
 
 ## Universidad Tecnologica Nacional - Facultad Regional Cordoba - Argentina
 
