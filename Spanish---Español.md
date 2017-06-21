@@ -7,7 +7,7 @@
 * [Usando PumaScript](#Usando-PumaScript)
 * [¿Qué problema soluciona PumaScript?](#¿Qué-problema-soluciona-PumaScript?)
 * [Editor PumaScript](#Editor-PumaScript)
-* [Meta-funciones de PumaScript](#Meta-funciones de PumaScript)
+* [Meta-funciones de PumaScript](#Meta-funciones-de-PumaScript)
 * [El Equipo PumaScript](El-Equipo-PumaScript)
 * [Diseño e implementación de PumaScript](#Diseño-e-implementación-de-PumaScript)
 * [Pasos de ejecución de PumaScript](#Pasos-de-ejecución-de-PumaScript)
