@@ -133,6 +133,7 @@ var resultado = pumaFindByProperty(ast, "expression.left.name", "a");
 // Para buscar el nodo con expresión binaria "3 + 4"
 resultado = pumaFindByType(ast, "BinaryExpression");
 ```
+```
 // Para buscar los nodos "a = 2" y "b = 3 + 4"
 // Este ejemplo utiliza una función de comparación personalizada para coincidir con el valor de la propiedad "left.name"
 resultado = pumaFindByProperty(ast, "left.name", 1, function(value1, value2){ return value1.length === value2; } );
