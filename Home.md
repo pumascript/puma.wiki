@@ -1,4 +1,4 @@
-![PumaScript](https://wallpaperscraft.com/image/muzzle_puma_eyes_close-up_31881_3840x1200.jpg)
+![PumaScript]()
 # Welcome to the PumaScript wiki!
 
 * [What Is PumaScript?](#what-is-pumascript)
