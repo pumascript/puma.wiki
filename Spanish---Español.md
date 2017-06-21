@@ -142,15 +142,15 @@ Ambas funciones devuelven un Array con los resultados. Si la matriz está vacía
  
 ## El Equipo PumaScript
  
-*Ricardo Medel
-*Alexis Ferreyra
-*Emanuel Ravera
-*Albertina Durante
-*Nestor Navarro
-*Pedro Lucas Astrada
-*Alan Pipino
-*Carlos Ryser
-*Marcelo Pignataro
+* Ricardo Medel
+* Alexis Ferreyra
+* Emanuel Ravera
+* Albertina Durante
+* Nestor Navarro
+* Pedro Lucas Astrada
+* Alan Pipino
+* Carlos Ryser
+* Marcelo Pignataro
  
  
 ## Diseño e implementación de PumaScript
