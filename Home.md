@@ -66,7 +66,12 @@ The editor shows two frames side by side. The one in the left allows writing cod
 To setup the editor, you need to have bower installed on your local system, and then in the editor folder run:
 
 ```
-    bower install
+git clone https://github.com/emravera/puma.git
+npm install
+npm install -g grunt-cli
+npm install -g bower
+grunt init
+
 ```
 
 Note that you can use any text editor to write PumaScript code. Then, use the "evalPuma" function run your code by using JavaScript.
