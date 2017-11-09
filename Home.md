@@ -1,4 +1,3 @@
-![PumaScript]()
 # Welcome to the PumaScript wiki!
 
 * [What Is PumaScript?](#what-is-pumascript)
@@ -11,8 +10,8 @@
 * [Work with Git](https://github.com/emravera/puma/wiki/working-with-Git)
 * [The PumaScript Team](#the-pumascript-team)
 
-
 ***
+
 ## What Is PumaScript?
 PumaScript is a research programming language based on JavaScript. It has exactly the same syntax and semantic than JavaScript plus meta-programming capabilities and re-writing features.
 
@@ -21,8 +20,7 @@ A number of PumaScript features are based on LayerD project. Which is a meta-pro
 
 ## What Is PumaScript For?
 
-
-## Simple PumaScript
+### Simple PumaScript
 
 Any JavaScript program is a PumaScript program.
 
@@ -34,7 +32,7 @@ Any JavaScript program is a PumaScript program.
 To execute a JavaScript program in PumaScript runtime use the "evalPuma" function.
 
 
-## Use PumaScript with require
+### Use PumaScript with require
 
 PumaScript was developed as a AMD module so it can be used with any JS module loader. In order to use in your project copy the src folder to your project.
 
@@ -52,34 +50,9 @@ Now you can use it inside your code in this way:
 ```
 
 
-## What Problem Does PumaScript Solve?
+## Dive into PumaScript
 
-
-## PumaScript Editor
-A simple PumaScript editor is available here:
-
-```
-    editor/puma-editor.html
-```
-The editor shows two frames side by side. The one in the left allows writing code in PumaScript language and the one in the right is used to see the results of re-writing after pressing the button "Execute".
-
-To setup the editor, you need to have bower installed on your local system, and then in the editor folder run:
-
-```
-git clone https://github.com/emravera/puma.git
-npm install
-npm install -g grunt-cli
-npm install -g bower
-grunt init
-
-```
-
-Note that you can use any text editor to write PumaScript code. Then, use the "evalPuma" function run your code by using JavaScript.
-
-We are working in a node.js module in order to use PumaScript integrated in your development cycle in a similar way to code minifiers or static analysis tools like JSHint.
-
-
-## PumaScript meta-functions
+### PumaScript meta-functions
 
 PumaScript allows the construction of meta-functions. These meta-functions can be used to run introspection into normal runtime scripts or to re-write portions of the program.
 
@@ -99,7 +72,7 @@ The sample declares the meta-function "sum" that takes two arguments. These argu
 The return expression use the special function "pumaAst" to build a new AST and replace the identifiers "$a" and "$b" with the AST of the actual arguments. In the sample, "sum" is called with literals "5" and "6". So, the expression "sum(5, 6)" will be re-written as just the addition "5 + 6".
 
 
-## A more useful example:
+### A more useful example:
 
 This example show how to use PumaScript to re-write JQuery selectors into native JavaScript functions:
 
@@ -126,7 +99,7 @@ jQuery(document.getElementById('#main-panel'));
 A meta-function can avoid re-writing the caller expression by returning null instead of the AST.
 
 
-## Search in AST using Intrinsic Functions
+### Search in AST using Intrinsic Functions
 
 There are two global functions that can be used to search for nodes inside a portion of AST.
 
@@ -155,15 +128,42 @@ result = pumaFindByProperty(ast, "left.name", 1, function(value1, value2){ retur
 ```
 Both functions returns an Array with the results. If the array is empty it means that none was found.
 
+## PumaScript Editor
+
+By PumaScript editor you could learn and test examples and your work. It is available here:
+
+```
+    editor/puma-editor.html
+```
+The editor shows two frames side by side. The one in the left allows writing code in PumaScript language and the one in the right is used to see the results of re-writing after pressing the button "Execute".
+
+To setup the editor you must run into the editor folder the command below:
+
+```
+npm install
+
+```
+
+Note that you can use any text editor to write PumaScript code. Then, use the "evalPuma" function run your code by using JavaScript.
+
+We are working in a node.js module in order to use PumaScript integrated in your development cycle in a similar way to code minifiers or static analysis tools like JSHint.
+
+Happy coding :)
 
 ## The PumaScript Team
 
+* Ricardo Medel
 * Alexis Ferreyra
 * Emanuel Ravera
-* Nestor Navarro
-* Ricardo Medel
 * Albertina Durante
-* Diego Campos
+* Nestor Navarro
+* Pedro Lucas Astrada
+* Alan Pipino
+* Carlos Ryser
+* Marcelo Pignataro
+* Martín Navarro
+* Gustavo Rios
+* Samuel Patiño
 
 ## Universidad Tecnologica Nacional - Facultad Regional Cordoba - Argentina
 
